@@ -58,31 +58,27 @@
 <main>
 
 <h1>LockIn — Privacy Policy</h1>
-<p class="sub">Last updated 1 September 2026</p>
+<p class="sub">Last updated 26 December 2026</p>
 
-<p>LockIn is a personal self-improvement app: focus sessions, habit tracking, and an optional community. It ships as an Android app and as a Chrome/Firefox browser extension built from the same codebase. This policy explains what the app collects, what it does not, and how to get your data removed.</p>
+<p>LockIn is a personal self-improvement app: focus sessions and habit tracking. Some versions also include a community and groups; where this policy describes those, it applies only if your version has them. It ships as an Android app and as a Chrome/Firefox browser extension built from the same codebase. This policy explains what the app collects, what it does not, and how to get your data removed.</p>
 
 <p>LockIn is operated by an individual developer. You can reach us at <a href="mailto:lockinpill@gmail.com">lockinpill@gmail.com</a>.</p>
 
 <div class="card">
   <h3>The short version</h3>
-  <p>Your habits, focus sessions, XP and achievements never leave your phone. We ask for an email address only so you can sign in, and you can skip even that by continuing as a guest. If you post in the community, that post is visible to other signed-in users. We do not run ads, we do not use analytics, and we do not sell anything to anyone.</p>
+  <p>Your habits, focus sessions, XP and achievements are stored on your device and synced to a private cloud account that other users cannot see. The app creates a guest account for this automatically the first time you open it. You only need to give an email address if you want to sign in on another device. We collect crash reports so we can fix bugs. If you post in the community, that post is visible to other signed-in users. We do not run ads, we do not use advertising or marketing analytics, and we do not sell anything to anyone.</p>
 </div>
 
 <h2>What stays on your device</h2>
 
-<p>Most of what LockIn knows about you is stored only in the app's own storage on your phone. It is not uploaded, not backed up to us, and not visible to us or anyone else:</p>
+<p>These are stored only in the app's own storage and are not uploaded to us:</p>
 
 <ul>
-  <li>Your habits, their settings, and every completion you log</li>
-  <li>Your streaks and habit statistics</li>
-  <li>Your focus session history — durations, interruptions, scores</li>
-  <li>Your XP, level, rank and achievements</li>
   <li>Your chosen pot skins, water styles and theme</li>
   <li>Your notification preferences</li>
 </ul>
 
-<p>Because this data is local, uninstalling LockIn deletes it permanently. We cannot recover it for you.</p>
+<p>Uninstalling LockIn deletes everything held on your device. It does not delete the copy synced to your account; see <a href="#deleting-your-data">Deleting your data</a>.</p>
 
 <h2>What we collect</h2>
 
@@ -96,8 +92,33 @@
     </tr>
     <tr>
       <td>An anonymous account identifier</td>
-      <td>To tell your community posts apart from other people's</td>
+      <td>To store your synced data under your account and, where available, to tell your posts apart from other people's</td>
+      <td>Created automatically the first time you open the app online, as a guest</td>
+    </tr>
+    <tr>
+      <td>Habits: names, settings and every completion you log</td>
+      <td>To back up your progress and sync it between your devices</td>
       <td>Whenever you are signed in, including as a guest</td>
+    </tr>
+    <tr>
+      <td>Focus sessions: dates, durations, number of interruptions and scores</td>
+      <td>To back up your progress and sync it between your devices</td>
+      <td>Whenever you are signed in, including as a guest</td>
+    </tr>
+    <tr>
+      <td>XP history, achievements and mini-game plays</td>
+      <td>To back up your progress and sync it between your devices</td>
+      <td>Whenever you are signed in, including as a guest</td>
+    </tr>
+    <tr>
+      <td>Crash reports: the error, the app version, your device model and operating system, and an installation identifier</td>
+      <td>To find and fix bugs</td>
+      <td>When the Android app starts, and when it hits an error</td>
+    </tr>
+    <tr>
+      <td>Groups you create or join, and your display name in them</td>
+      <td>To run the group and show its members</td>
+      <td>Only if you use Groups</td>
     </tr>
     <tr>
       <td>Posts, comments and upvotes</td>
@@ -159,7 +180,8 @@
   <li>The <strong>current session's totals</strong> — how much focused, neutral, and distracting time this session contains, per host. Cleared when the next session starts.</li>
   <li>A <strong>local distraction ledger</strong> — per-host daily totals for the last 90 days, so the extension can show you which sites cost you the most focus this week and this month. Older entries are deleted automatically.</li>
 </ul>
-<p>None of this is uploaded, synced to your other devices, or visible to us. There is no server involved, no analytics, and no third-party code in the extension. Removing the extension deletes all of it.</p>
+<p>These hostnames are never uploaded, synced to your other devices, or visible to us. Removing the extension deletes them.</p>
+<p>The extension does sync the same account data as the app: habits, focus session results, XP and achievements. A synced focus session contains its duration, score and number of interruptions, but not which sites you visited. This uses Google Firebase code bundled with the extension.</p>
 
 <h3>Optional site blocking</h3>
 <p>If you turn on site blocking, the extension asks your browser for permission to run on the pages you have chosen to block. It uses this <em>only</em> to replace a blocked page with a reminder screen during a session. It still never reads the page's content or address beyond the hostname, and you can decline the permission and keep using everything else.</p>
@@ -168,6 +190,8 @@
 <p>The extension's focus, habit, streak, and achievement reminders are all generated and scheduled on your own computer using the browser's alarms and notifications. There is no push server, and the extension does not use Firebase Cloud Messaging.</p>
 
 <h2>What other people can see</h2>
+
+<p>If your version includes groups, the name, description and member list of a public group are visible to every signed-in LockIn user, and those of a private group to its members. Members are shown by display name.</p>
 
 <p>Community is a shared space. If you post or comment there, the following is visible to every signed-in LockIn user:</p>
 
@@ -189,9 +213,9 @@
 
 <h2>Who we share data with</h2>
 
-<p>We do not sell your data, share it with advertisers, or use it to build advertising profiles. LockIn contains no advertising SDK and no analytics SDK.</p>
+<p>We do not sell your data, share it with advertisers, or use it to build advertising profiles. LockIn contains no advertising SDK.</p>
 
-<p>The app uses <strong>Google Firebase</strong> to run its account system, community database, photo storage and notifications. Firebase processes this data on our behalf as a service provider. Their handling is governed by the <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Privacy and Security policy</a>.</p>
+<p>The app uses <strong>Google Firebase</strong> to run its account system, database, photo storage, notifications and crash reporting (Firebase Crashlytics). Firebase processes this data on our behalf as a service provider. Their handling is governed by the <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Privacy and Security policy</a>.</p>
 
 <p>Firebase also collects limited technical information needed to operate the service — for example an IP address when your device connects. We do not use this for tracking.</p>
 
@@ -199,12 +223,13 @@
 
 <h2>Where your data is held</h2>
 
-<p>Community data and account information are stored on Google Cloud infrastructure in the <strong>asia-south1 region (Mumbai, India)</strong>.</p>
+<p>Your synced data and any community data are stored in Google's Cloud Firestore database in the <strong>asia-south1 region (Mumbai, India)</strong>. Sign-in details, notifications and crash reports are handled by other Firebase services, which may process them in other countries where Google operates.</p>
 
 <h2>How long we keep it</h2>
 
 <ul>
-  <li><strong>Account data</strong> — for as long as your account exists.</li>
+  <li><strong>Account data and synced data</strong> — for as long as your account exists.</li>
+  <li><strong>Crash reports</strong> — kept by Firebase Crashlytics for a limited period, then deleted automatically.</li>
   <li><strong>Posts and comments</strong> — until you delete them, or a moderator removes them.</li>
   <li><strong>Reports</strong> — kept after they are resolved, so there is a record that reports were reviewed.</li>
   <li><strong>On-device data</strong> — until you delete it in the app or uninstall LockIn.</li>
@@ -216,7 +241,11 @@
 
 <p>You can delete individual posts and comments yourself at any time from the post's menu.</p>
 
-<p>To delete your <strong>account and all associated data</strong>, open <strong>Profile → Account → Delete account</strong> in the app. This permanently removes your sign-in account, your community posts and comments, and your blocks and hidden posts. You will be asked to confirm, and to re-enter your password first. Reports you have filed are kept, without your identity attached, so there is a record that they were reviewed.</p>
+<p>To delete your <strong>account and all associated data</strong>, open <strong>Profile → Account → Delete account</strong> in the app. This permanently removes your sign-in account, your synced habits, focus sessions, XP, achievements and mini-game plays, your community posts and comments, your blocks and hidden posts, the groups you own, and your membership of other groups. You will be asked to confirm and, if you signed up with email, to re-enter your password first.</p>
+
+<p>Two things remain, linked only to the identifier of an account that no longer exists: reports you filed, so there is a record that they were reviewed, and upvotes you gave to other people's posts.</p>
+
+<p>Because guest accounts have no email address, delete a guest account in the app <strong>before</strong> uninstalling. After that we have no way to tell which account was yours.</p>
 
 <p>If you cannot access the app, email <a href="mailto:lockinpill@gmail.com">lockinpill@gmail.com</a> from the address you signed up with and we will do the same within 30 days.</p>
 
@@ -232,7 +261,7 @@
 
 <h2>Security</h2>
 
-<p>Data in transit is encrypted. Access to community data is restricted by server-side security rules, so accounts can only read and write what they are entitled to. No system is perfectly secure, and we cannot guarantee absolute security.</p>
+<p>Data in transit is encrypted. Access to synced and community data is restricted by server-side security rules, so accounts can only read and write what they are entitled to. No system is perfectly secure, and we cannot guarantee absolute security.</p>
 
 <h2>Changes to this policy</h2>
 
@@ -243,7 +272,7 @@
 <p><a href="mailto:lockinpill@gmail.com">lockinpill@gmail.com</a></p>
 
 <footer>
-  LockIn · Privacy Policy · Last updated 1 September 2026
+  LockIn · Privacy Policy · Last updated 26 December 2026
 </footer>
 
 </main>
